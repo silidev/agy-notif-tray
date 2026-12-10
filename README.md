@@ -25,3 +25,7 @@ Your selected mode is stored locally in `%LOCALAPPDATA%\agy-notif-tray\state.jso
 ## Pinning on Windows 11
 
 If Windows 11 places the icon in the taskbar overflow menu (`^`) on first launch, open **Settings > Personalization > Taskbar > Other system tray icons** and toggle **agy-notif-tray** (or `pythonw.exe`) to **On**.
+
+## Tested Environment
+
+Tested on Windows 10 Pro (build 19045) with Python 3.11.9.
